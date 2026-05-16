@@ -1,0 +1,28 @@
+{
+  "name": "claude-trading-skills",
+  "description": "54 production-ready trading and market analysis skills for Claude AI: technical analysis, market breadth, sector rotation, earnings plays, dividend screening, backtesting, portfolio management, and edge strategy development.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sjbrenchley89"
+  },
+  "homepage": "https://github.com/sjbrenchley89/claude-trading-skills",
+  "repository": "https://github.com/sjbrenchley89/claude-trading-skills",
+  "license": "MIT",
+  "skills": "./skills",
+  "keywords": [
+    "trading",
+    "finance",
+    "stocks",
+    "technical-analysis",
+    "market-breadth",
+    "backtesting",
+    "portfolio",
+    "earnings",
+    "dividends",
+    "options",
+    "canslim",
+    "ibd",
+    "vcp"
+  ],
+  "category": "finance"
+}

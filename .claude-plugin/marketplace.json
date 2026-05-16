@@ -1,0 +1,338 @@
+{
+  "name": "claude-trading-skills",
+  "owner": {
+    "name": "sjbrenchley89",
+    "url": "https://github.com/sjbrenchley89"
+  },
+  "description": "54 production-ready trading and market analysis skills for Claude AI",
+  "metadata": {
+    "version": "1.0.0",
+    "description": "54 skills covering technical analysis, market breadth, sector analysis, earnings plays, dividend strategies, backtesting, portfolio management, and edge development. Compatible with Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "technical-analyst",
+      "source": "./skills/technical-analyst",
+      "description": "Chart pattern recognition, technical indicator analysis, support/resistance levels, trend identification",
+      "category": "trading"
+    },
+    {
+      "name": "market-breadth-analyzer",
+      "source": "./skills/market-breadth-analyzer",
+      "description": "Advance/decline ratios, new highs/lows, McClellan oscillator, market internals",
+      "category": "trading"
+    },
+    {
+      "name": "backtest-expert",
+      "source": "./skills/backtest-expert",
+      "description": "Strategy backtesting, walk-forward analysis, Monte Carlo simulation, performance attribution",
+      "category": "trading"
+    },
+    {
+      "name": "canslim-screener",
+      "source": "./skills/canslim-screener",
+      "description": "IBD CANSLIM criteria screening: EPS growth, sales growth, new highs, institutional sponsorship",
+      "category": "trading"
+    },
+    {
+      "name": "vcp-screener",
+      "source": "./skills/vcp-screener",
+      "description": "Volatility Contraction Pattern identification, pivot point detection, base counting",
+      "category": "trading"
+    },
+    {
+      "name": "breakout-trade-planner",
+      "source": "./skills/breakout-trade-planner",
+      "description": "Breakout setup identification, entry/stop/target planning, position sizing for breakouts",
+      "category": "trading"
+    },
+    {
+      "name": "portfolio-manager",
+      "source": "./skills/portfolio-manager",
+      "description": "Portfolio construction, sector allocation, correlation analysis, risk-adjusted returns",
+      "category": "trading"
+    },
+    {
+      "name": "position-sizer",
+      "source": "./skills/position-sizer",
+      "description": "Kelly criterion, fixed fractional sizing, risk-per-trade calculation, portfolio heat management",
+      "category": "trading"
+    },
+    {
+      "name": "earnings-trade-analyzer",
+      "source": "./skills/earnings-trade-analyzer",
+      "description": "Earnings drift analysis, implied move calculation, historical reaction patterns",
+      "category": "trading"
+    },
+    {
+      "name": "earnings-calendar",
+      "source": "./skills/earnings-calendar",
+      "description": "Earnings date tracking, estimate consensus, whisper numbers, seasonal patterns",
+      "category": "trading"
+    },
+    {
+      "name": "options-strategy-advisor",
+      "source": "./skills/options-strategy-advisor",
+      "description": "Options strategy selection, Greeks analysis, IV rank/percentile, spread construction",
+      "category": "trading"
+    },
+    {
+      "name": "sector-analyst",
+      "source": "./skills/sector-analyst",
+      "description": "Sector rotation analysis, relative strength ranking, industry group leadership",
+      "category": "trading"
+    },
+    {
+      "name": "macro-regime-detector",
+      "source": "./skills/macro-regime-detector",
+      "description": "Economic regime classification, yield curve analysis, inflation regime detection",
+      "category": "trading"
+    },
+    {
+      "name": "market-environment-analysis",
+      "source": "./skills/market-environment-analysis",
+      "description": "Bull/bear market identification, volatility regime, risk-on/risk-off assessment",
+      "category": "trading"
+    },
+    {
+      "name": "market-top-detector",
+      "source": "./skills/market-top-detector",
+      "description": "Distribution day counting, topping pattern recognition, institutional selling signals",
+      "category": "trading"
+    },
+    {
+      "name": "ibd-distribution-day-monitor",
+      "source": "./skills/ibd-distribution-day-monitor",
+      "description": "IBD-style distribution day tracking, market follow-through day identification",
+      "category": "trading"
+    },
+    {
+      "name": "ftd-detector",
+      "source": "./skills/ftd-detector",
+      "description": "Follow-through day detection, confirmation signals for new market uptrends",
+      "category": "trading"
+    },
+    {
+      "name": "institutional-flow-tracker",
+      "source": "./skills/institutional-flow-tracker",
+      "description": "Dark pool activity, options flow, unusual volume, institutional accumulation/distribution",
+      "category": "trading"
+    },
+    {
+      "name": "market-news-analyst",
+      "source": "./skills/market-news-analyst",
+      "description": "News sentiment analysis, catalyst identification, market-moving event assessment",
+      "category": "trading"
+    },
+    {
+      "name": "finviz-screener",
+      "source": "./skills/finviz-screener",
+      "description": "Finviz filter construction, screener result analysis, watchlist building",
+      "category": "trading"
+    },
+    {
+      "name": "us-stock-analysis",
+      "source": "./skills/us-stock-analysis",
+      "description": "Fundamental + technical synthesis for US equities, stock scoring, investment thesis",
+      "category": "trading"
+    },
+    {
+      "name": "dividend-growth-pullback-screener",
+      "source": "./skills/dividend-growth-pullback-screener",
+      "description": "Dividend growth stocks at pullback levels, yield on cost analysis, payout sustainability",
+      "category": "trading"
+    },
+    {
+      "name": "value-dividend-screener",
+      "source": "./skills/value-dividend-screener",
+      "description": "Value + dividend combination screening, Graham criteria, dividend safety scoring",
+      "category": "trading"
+    },
+    {
+      "name": "kanchi-dividend-sop",
+      "source": "./skills/kanchi-dividend-sop",
+      "description": "Dividend investment standard operating procedure, systematic dividend stock evaluation",
+      "category": "trading"
+    },
+    {
+      "name": "kanchi-dividend-review-monitor",
+      "source": "./skills/kanchi-dividend-review-monitor",
+      "description": "Portfolio dividend review monitoring, cut risk assessment, reinvestment analysis",
+      "category": "trading"
+    },
+    {
+      "name": "kanchi-dividend-us-tax-accounting",
+      "source": "./skills/kanchi-dividend-us-tax-accounting",
+      "description": "US dividend tax treatment, qualified vs ordinary dividends, tax-loss harvesting",
+      "category": "trading"
+    },
+    {
+      "name": "breadth-chart-analyst",
+      "source": "./skills/breadth-chart-analyst",
+      "description": "Market breadth charting, A/D line divergences, breadth thrust signals",
+      "category": "trading"
+    },
+    {
+      "name": "uptrend-analyzer",
+      "source": "./skills/uptrend-analyzer",
+      "description": "Uptrend health assessment, moving average alignment, momentum continuation signals",
+      "category": "trading"
+    },
+    {
+      "name": "downtrend-duration-analyzer",
+      "source": "./skills/downtrend-duration-analyzer",
+      "description": "Bear market duration analysis, downtrend stage identification, recovery timing",
+      "category": "trading"
+    },
+    {
+      "name": "parabolic-short-trade-planner",
+      "source": "./skills/parabolic-short-trade-planner",
+      "description": "Parabolic move identification, short-selling setup planning, blow-off top recognition",
+      "category": "trading"
+    },
+    {
+      "name": "pair-trade-screener",
+      "source": "./skills/pair-trade-screener",
+      "description": "Statistical arbitrage pair identification, cointegration testing, spread mean reversion",
+      "category": "trading"
+    },
+    {
+      "name": "pead-screener",
+      "source": "./skills/pead-screener",
+      "description": "Post-earnings announcement drift identification, momentum after earnings surprises",
+      "category": "trading"
+    },
+    {
+      "name": "scenario-analyzer",
+      "source": "./skills/scenario-analyzer",
+      "description": "Trade scenario modeling, P&L analysis under different market conditions",
+      "category": "trading"
+    },
+    {
+      "name": "signal-postmortem",
+      "source": "./skills/signal-postmortem",
+      "description": "Trade signal review, what-went-wrong analysis, pattern improvement suggestions",
+      "category": "trading"
+    },
+    {
+      "name": "exposure-coach",
+      "source": "./skills/exposure-coach",
+      "description": "Portfolio exposure management, sector/factor exposure analysis, risk budget allocation",
+      "category": "trading"
+    },
+    {
+      "name": "data-quality-checker",
+      "source": "./skills/data-quality-checker",
+      "description": "Market data validation, price/volume anomaly detection, split/dividend adjustment verification",
+      "category": "trading"
+    },
+    {
+      "name": "economic-calendar-fetcher",
+      "source": "./skills/economic-calendar-fetcher",
+      "description": "Economic data release scheduling, market impact assessment, Fed meeting analysis",
+      "category": "trading"
+    },
+    {
+      "name": "us-market-bubble-detector",
+      "source": "./skills/us-market-bubble-detector",
+      "description": "Bubble indicator tracking, valuation extremes, sentiment excess measurement",
+      "category": "trading"
+    },
+    {
+      "name": "theme-detector",
+      "source": "./skills/theme-detector",
+      "description": "Market theme identification, narrative momentum tracking, thematic basket construction",
+      "category": "trading"
+    },
+    {
+      "name": "trade-hypothesis-ideator",
+      "source": "./skills/trade-hypothesis-ideator",
+      "description": "Trade idea generation, hypothesis structuring, risk/reward articulation",
+      "category": "trading"
+    },
+    {
+      "name": "trader-memory-core",
+      "source": "./skills/trader-memory-core",
+      "description": "Trade journal management, pattern library building, personal edge documentation",
+      "category": "trading"
+    },
+    {
+      "name": "stanley-druckenmiller-investment",
+      "source": "./skills/stanley-druckenmiller-investment",
+      "description": "Druckenmiller macro + growth investing framework: liquidity analysis, trend identification",
+      "category": "trading"
+    },
+    {
+      "name": "edge-strategy-designer",
+      "source": "./skills/edge-strategy-designer",
+      "description": "Trading edge design: strategy specification, rule definition, entry/exit criteria",
+      "category": "trading"
+    },
+    {
+      "name": "edge-strategy-reviewer",
+      "source": "./skills/edge-strategy-reviewer",
+      "description": "Strategy quality review: overfitting detection, robustness testing, edge validation",
+      "category": "trading"
+    },
+    {
+      "name": "edge-candidate-agent",
+      "source": "./skills/edge-candidate-agent",
+      "description": "Edge candidate generation: pattern mining, anomaly identification, hypothesis creation",
+      "category": "trading"
+    },
+    {
+      "name": "edge-signal-aggregator",
+      "source": "./skills/edge-signal-aggregator",
+      "description": "Multi-signal combination, signal weighting, ensemble approach construction",
+      "category": "trading"
+    },
+    {
+      "name": "edge-concept-synthesizer",
+      "source": "./skills/edge-concept-synthesizer",
+      "description": "Trading concept synthesis: combining market insights into coherent strategies",
+      "category": "trading"
+    },
+    {
+      "name": "edge-hint-extractor",
+      "source": "./skills/edge-hint-extractor",
+      "description": "Edge hint mining from data, literature, and market observations",
+      "category": "trading"
+    },
+    {
+      "name": "edge-pipeline-orchestrator",
+      "source": "./skills/edge-pipeline-orchestrator",
+      "description": "Full edge development pipeline orchestration: from idea to validated strategy",
+      "category": "trading"
+    },
+    {
+      "name": "skill-designer",
+      "source": "./skills/skill-designer",
+      "description": "Trading skill design: creating new domain-specific skills for market analysis",
+      "category": "trading"
+    },
+    {
+      "name": "skill-idea-miner",
+      "source": "./skills/skill-idea-miner",
+      "description": "New skill idea generation from trading workflows and pain points",
+      "category": "trading"
+    },
+    {
+      "name": "skill-integration-tester",
+      "source": "./skills/skill-integration-tester",
+      "description": "Skill integration testing: validating skill workflows and outputs",
+      "category": "trading"
+    },
+    {
+      "name": "dual-axis-skill-reviewer",
+      "source": "./skills/dual-axis-skill-reviewer",
+      "description": "Skill quality review across technical accuracy and practical usability dimensions",
+      "category": "trading"
+    },
+    {
+      "name": "strategy-pivot-designer",
+      "source": "./skills/strategy-pivot-designer",
+      "description": "Strategy adaptation to changing market conditions, regime-aware pivot planning",
+      "category": "trading"
+    }
+  ]
+}
